@@ -3,14 +3,28 @@
     /* border: 1px solid cornsilk; */
 }
 body{
+    height: 100vh;
     background-color: black;
     color: aliceblue;
+    background-image: url(images/geometry.jpg);
+    background-position: 60% center;
+    background-size: contain;
+    border: 1px solid red;
+    background-repeat: repeat-x;
+    background-attachment: scroll;
 }
-
 .d1{
     width: 60vw;
     height: 40vh;
-    border: 1px solid green;
-    background-color: aqua;
+    border: 2px solid rgb(182, 109, 14);
+    background-color: rgb(0, 68, 255);
+    background-image: url(images/art.jpg);
+    background-position:  60% center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
 }
 
+header h1{
+    background-color: rgb(196, 24, 24)
+}
