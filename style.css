@@ -4,7 +4,11 @@ body{
     color: aliceblue;
 }
 
-        p{
-            font-size: 20px;
-            color: coral;
-        }
+p{
+    font-size: 20px;
+    color: coral;
+}
+
+h2{
+    color: aqua;
+}
