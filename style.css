@@ -6,12 +6,9 @@ body{
     color: aliceblue;
 }
 
-h1 ~ p{
+p{
     font-size: 20px;
     color: coral;
 }
 
-p[lang='en']{
-    font-weight: 700;
-}
 
