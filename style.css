@@ -1,5 +1,6 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid cornsilk;
 }
 body{
     background-color: black;
@@ -9,5 +10,11 @@ body{
 p{
     font-size: 30px;
     color: #CC91CF;
+    width: 50%;
+}
+
+h1{
+    padding: 50px;
+    margin: 50px;
 }
 
