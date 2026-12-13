@@ -11,3 +11,7 @@ h1 ~ p{
     color: coral;
 }
 
+p[lang='en']{
+    font-weight: 700;
+}
+
