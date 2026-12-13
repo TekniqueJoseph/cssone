@@ -3,15 +3,16 @@
     /* border: 1px solid cornsilk; */
 }
 body{
-    height: 100vh;
-    background-color: black;
+    /* height: 100vh; */
+    /* background-color: black; */
     color: aliceblue;
-    background-image: url(images/geometry.jpg);
-    background-position: 60% center;
-    background-size: contain;
+    /* background-image: url(images/geometry.jpg); */
+    /* background-position:; */
+    /* background-size: 100%;
     border: 1px solid red;
-    background-repeat: repeat-x;
-    background-attachment: scroll;
+    background-repeat: repeat-y;
+    background-attachment: fixed; */
+    background: url(images/geometry.jpg) no-repeat center/100% fixed;
 }
 .d1{
     width: 60vw;
@@ -19,10 +20,11 @@ body{
     border: 2px solid rgb(182, 109, 14);
     background-color: rgb(0, 68, 255);
     background-image: url(images/art.jpg);
-    background-position:  60% center;
-    background-size: contain;
+    background-position: 0% 15%;
+    background-size: 60vw 40vh;
     background-repeat: no-repeat;
-    background-attachment: scroll;
+    background-attachment: fixed;
+    overflow: scroll;
 }
 
 header h1{
