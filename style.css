@@ -15,18 +15,25 @@ body{
     background: url(images/geometry.jpg) no-repeat center/100% fixed;
 }
 .d1{
-    width: 60vw;
+    width: 50vw;
     height: 40vh;
     border: 2px solid rgb(182, 109, 14);
     background-color: rgb(0, 68, 255);
     background-image: url(images/art.jpg);
-    background-position: 0% 15%;
-    background-size: 60vw 40vh;
+    /* background-position: 0% 15%; */
+    background-position: right 650px bottom 73px;
+    /* background-size: 60vw 50vh; */
+    background-size: 80% auto;
     background-repeat: no-repeat;
     background-attachment: fixed;
     overflow: scroll;
 }
 
+.d1{
+    color: rgba(144, 163, 180, .65);
+}
+
+
 header h1{
-    background-color: rgb(196, 24, 24)
+    background-color: rgba(196, 24, 24, 30%)
 }
