@@ -8,15 +8,54 @@ body{
     color: aliceblue;
 
 }
-
-img{
-    height: 20vh;
-    width: 20vw;
+h1{
+    text-align: center;
 }
 
-div{
-    height: 100px;
-    width: 200px;  
-    border: 1px solid white;
-    background-color: green;
+.mcontainer{
+    margin: 0 auto;
+    width: 65%;
+}
+.im1{
+    height: 30vh;
+    width: 45%;
+}
+.pcontainer{
+    vertical-align: top;
+    display: inline-block;
+    height: 30vh;
+    width: 45%;
+    /* border: 1px solid white; */
+    background-color: rgb(3, 66, 3);
+    font-size: 38px;
+    padding-left: 30px;
+    padding-top: 0px;
+}
+
+.pcontainer p{
+    margin-top: 18px;
+    padding-top: 0px;
+    color: rgba(232, 239, 245, .85);
+}
+.im2{
+    margin-left: 25%;
+    margin-top: 32px;
+    width: 45vw;
+    height: 40vh;
+    border-radius:12px;
+}
+.ldiv{
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 18px;
+    margin-top: 25px;
+    width: 25%;
+    height: 48px;
+    background-color: coral;
+    border-radius: 8px;
+}
+.ldiv a{
+    text-decoration: none;
+    color: rgb(19, 35, 105);
+    font-size: 1.5rem;
 }
