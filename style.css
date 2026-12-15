@@ -18,18 +18,19 @@ h1{
 }
 .im1{
     height: 30vh;
-    width: 45%;
+    width: 49%;
 }
 .pcontainer{
     vertical-align: top;
     display: inline-block;
-    height: 30vh;
+    height: 29vh;
     width: 45%;
     /* border: 1px solid white; */
     background-color: rgb(3, 66, 3);
-    font-size: 38px;
-    padding-left: 30px;
-    padding-top: 0px;
+    font-size: 36px;
+    padding: 0 30px;
+    padding-top: 10px;
+    word-spacing: 3.15px;
 }
 
 .pcontainer p{
@@ -38,10 +39,11 @@ h1{
     color: rgba(232, 239, 245, .85);
 }
 .im2{
-    margin-left: 25%;
-    margin-top: 32px;
-    width: 45vw;
-    height: 40vh;
+    display: block;
+    margin: 24px auto;
+    /* margin-top: 32px; */
+    width: 60vw;
+    height: 45vh;
     border-radius:12px;
 }
 .ldiv{
