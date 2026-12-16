@@ -8,3 +8,23 @@ body{
     color: aliceblue;
 
 }
+#done{
+    width: 300px;
+    height: 125px;
+    background-color: aquamarine;
+    float: right;
+}
+
+#dtwo{
+    width: 75px;
+    height: 75px;
+    background-color: chocolate;
+}
+.clear{
+    clear: both;
+}
+
+img{
+    width: 250px;
+    height: 150px;
+}
