@@ -2,29 +2,60 @@
     font-family: Arial, Helvetica, sans-serif;
     /* border: 1px solid cornsilk; */
 }
-body{
 
+body{
     background-color: black;
     color: aliceblue;
-
+    margin: 0px;
+    margin: 0 auto;
 }
-#done{
-    width: 300px;
-    height: 125px;
-    background-color: aquamarine;
-    float: right;
+.hdiv{
+    background-color: blueviolet;
+    height: 14vh;
+    border-bottom: 2px solid salmon;
+}
+nav{
+
+    /* text-align: right; */
+    /* margin-top: 0px; */
+    float:right;
+    /* width: 100%; */
 }
 
-#dtwo{
-    width: 75px;
-    height: 75px;
-    background-color: chocolate;
+ul li{
+    margin-top: 0;
+    /* padding: 16px; */
+    list-style-type: none;
+    float: left;
+    /* display: inline-block; */
+    margin-right: 16px;
 }
 .clear{
     clear: both;
 }
-
+#wrapper{
+    /* float: right; */
+    width: 100vw;
+}
+.container{
+    margin-top: 12px;
+    float: left;
+    width: 32.5%;
+    height: 100%;
+    padding-left: 8px;
+}
+p{
+    margin-top: 0;
+    text-align: justify;
+    /* clear: both; */
+}
 img{
-    width: 250px;
-    height: 150px;
+    /* margin: 0 10px; */
+    width: 100%;
+    height: 8vw;
+    /* padding-right: 25px; */
+
+}
+.left{
+    color: red;
 }
